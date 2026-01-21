@@ -45,7 +45,7 @@
   },
   "devDependencies": {
     "@angular/build": "^20.1.1",
-    "@angular/cli": "^20.1.1",
+    "@angular/cli": "^21.1.0",
     "@angular/compiler-cli": "^20.1.0",
     "@angular/localize": "^20.1.0",
     "@ngx-formly/schematics": "^7.0.0",
